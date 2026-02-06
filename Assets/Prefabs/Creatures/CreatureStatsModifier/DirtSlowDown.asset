@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c9b9c5b5a0aa7d42bf4130803ac59c5, type: 3}
+  m_Name: DirtSlowDown
+  m_EditorClassIdentifier: 
+  creatureStatType: 0
+  modifier:
+    IsMultiplicator: 1
+    Value: -0.5
+    Timer: 0

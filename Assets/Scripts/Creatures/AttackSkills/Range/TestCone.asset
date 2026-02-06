@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e58ed4492e053064bb4e73dc772b3c3b, type: 3}
+  m_Name: TestCone
+  m_EditorClassIdentifier: 
+  cooldown: 1
+  delay: 1
+  duration: 0
+  prepareSound: {fileID: 0}
+  attackSound: {fileID: 0}
+  projectilePrefab: {fileID: 8432376434484243008, guid: 0f36d119e02f3254bb19b87a82c11102, type: 3}
+  projectileSpeed: 2
+  distanceToActivation: 100
+  angle: 31
+  projectilesAmount: 5
